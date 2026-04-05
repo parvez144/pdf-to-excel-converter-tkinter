@@ -1,0 +1,9 @@
+# Core dependencies (Required)
+pandas
+pdfplumber
+openpyxl
+
+# Optional dependencies for advanced extraction
+# Note: Camelot requires Ghostscript and Tkinter (standard)
+# camelot-py[cv]
+# tabula-py
